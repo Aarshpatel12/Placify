@@ -1,0 +1,1752 @@
+[
+  {
+    "id": 1,
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "category": "Trees",
+    "status": "unsolved"
+  },
+  {
+    "id": 2,
+    "title": "Best Time to Buy and Sell Stock",
+    "difficulty": "Medium",
+    "category": "Two Pointers",
+    "status": "unsolved"
+  },
+  {
+    "id": 3,
+    "title": "Contains Duplicate",
+    "difficulty": "Medium",
+    "category": "2-D Dynamic Programming",
+    "status": "solved"
+  },
+  {
+    "id": 4,
+    "title": "Product of Array Except Self",
+    "difficulty": "Medium",
+    "category": "Graphs",
+    "status": "solved"
+  },
+  {
+    "id": 5,
+    "title": "Maximum Subarray",
+    "difficulty": "Medium",
+    "category": "Backtracking",
+    "status": "solved"
+  },
+  {
+    "id": 6,
+    "title": "Maximum Product Subarray",
+    "difficulty": "Hard",
+    "category": "Array & Hashing",
+    "status": "solved"
+  },
+  {
+    "id": 7,
+    "title": "Find Minimum in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "category": "2-D Dynamic Programming",
+    "status": "solved"
+  },
+  {
+    "id": 8,
+    "title": "Search in Rotated Sorted Array",
+    "difficulty": "Easy",
+    "category": "Tries",
+    "status": "solved"
+  },
+  {
+    "id": 9,
+    "title": "3Sum",
+    "difficulty": "Medium",
+    "category": "Math & Geometry",
+    "status": "solved"
+  },
+  {
+    "id": 10,
+    "title": "Container With Most Water",
+    "difficulty": "Hard",
+    "category": "Array & Hashing",
+    "status": "unsolved"
+  },
+  {
+    "id": 11,
+    "title": "Sum of Two Integers",
+    "difficulty": "Medium",
+    "category": "Bit Manipulation",
+    "status": "solved"
+  },
+  {
+    "id": 12,
+    "title": "Number of 1 Bits",
+    "difficulty": "Hard",
+    "category": "Math & Geometry",
+    "status": "solved"
+  },
+  {
+    "id": 13,
+    "title": "Counting Bits",
+    "difficulty": "Easy",
+    "category": "Stack",
+    "status": "unsolved"
+  },
+  {
+    "id": 14,
+    "title": "Missing Number",
+    "difficulty": "Medium",
+    "category": "Array & Hashing",
+    "status": "unsolved"
+  },
+  {
+    "id": 15,
+    "title": "Reverse Bits",
+    "difficulty": "Hard",
+    "category": "Advanced Graphs",
+    "status": "unsolved"
+  },
+  {
+    "id": 16,
+    "title": "Climbing Stairs",
+    "difficulty": "Medium",
+    "category": "Sliding Window",
+    "status": "unsolved"
+  },
+  {
+    "id": 17,
+    "title": "Coin Change",
+    "difficulty": "Easy",
+    "category": "Linked List",
+    "status": "unsolved"
+  },
+  {
+    "id": 18,
+    "title": "Longest Increasing Subsequence",
+    "difficulty": "Medium",
+    "category": "Binary Search",
+    "status": "unsolved"
+  },
+  {
+    "id": 19,
+    "title": "Longest Common Subsequence",
+    "difficulty": "Medium",
+    "category": "Heap / Priority Queue",
+    "status": "solved"
+  },
+  {
+    "id": 20,
+    "title": "Word Break Problem",
+    "difficulty": "Medium",
+    "category": "Heap / Priority Queue",
+    "status": "solved"
+  },
+  {
+    "id": 21,
+    "title": "Combination Sum",
+    "difficulty": "Easy",
+    "category": "Greedy",
+    "status": "solved"
+  },
+  {
+    "id": 22,
+    "title": "House Robber",
+    "difficulty": "Hard",
+    "category": "Math & Geometry",
+    "status": "unsolved"
+  },
+  {
+    "id": 23,
+    "title": "House Robber II",
+    "difficulty": "Hard",
+    "category": "Advanced Graphs",
+    "status": "unsolved"
+  },
+  {
+    "id": 24,
+    "title": "Decode Ways",
+    "difficulty": "Easy",
+    "category": "Tries",
+    "status": "unsolved"
+  },
+  {
+    "id": 25,
+    "title": "Unique Paths",
+    "difficulty": "Medium",
+    "category": "2-D Dynamic Programming",
+    "status": "solved"
+  },
+  {
+    "id": 26,
+    "title": "Jump Game",
+    "difficulty": "Easy",
+    "category": "Trees",
+    "status": "unsolved"
+  },
+  {
+    "id": 27,
+    "title": "Clone Graph",
+    "difficulty": "Easy",
+    "category": "Graphs",
+    "status": "solved"
+  },
+  {
+    "id": 28,
+    "title": "Course Schedule",
+    "difficulty": "Medium",
+    "category": "Linked List",
+    "status": "unsolved"
+  },
+  {
+    "id": 29,
+    "title": "Pacific Atlantic Water Flow",
+    "difficulty": "Easy",
+    "category": "1-D Dynamic Programming",
+    "status": "solved"
+  },
+  {
+    "id": 30,
+    "title": "Number of Islands",
+    "difficulty": "Medium",
+    "category": "Math & Geometry",
+    "status": "solved"
+  },
+  {
+    "id": 31,
+    "title": "Longest Consecutive Sequence",
+    "difficulty": "Medium",
+    "category": "Trees",
+    "status": "solved"
+  },
+  {
+    "id": 32,
+    "title": "Alien Dictionary",
+    "difficulty": "Medium",
+    "category": "2-D Dynamic Programming",
+    "status": "unsolved"
+  },
+  {
+    "id": 33,
+    "title": "Graph Valid Tree",
+    "difficulty": "Easy",
+    "category": "1-D Dynamic Programming",
+    "status": "solved"
+  },
+  {
+    "id": 34,
+    "title": "Number of Connected Components in an Undirected Graph",
+    "difficulty": "Easy",
+    "category": "Advanced Graphs",
+    "status": "solved"
+  },
+  {
+    "id": 35,
+    "title": "Insert Interval",
+    "difficulty": "Hard",
+    "category": "Trees",
+    "status": "solved"
+  },
+  {
+    "id": 36,
+    "title": "Merge Intervals",
+    "difficulty": "Medium",
+    "category": "Tries",
+    "status": "unsolved"
+  },
+  {
+    "id": 37,
+    "title": "Non-overlapping Intervals",
+    "difficulty": "Medium",
+    "category": "Intervals",
+    "status": "solved"
+  },
+  {
+    "id": 38,
+    "title": "Meeting Rooms",
+    "difficulty": "Easy",
+    "category": "Binary Search",
+    "status": "unsolved"
+  },
+  {
+    "id": 39,
+    "title": "Meeting Rooms II",
+    "difficulty": "Easy",
+    "category": "Tries",
+    "status": "solved"
+  },
+  {
+    "id": 40,
+    "title": "Reverse a Linked List",
+    "difficulty": "Medium",
+    "category": "2-D Dynamic Programming",
+    "status": "unsolved"
+  },
+  {
+    "id": 41,
+    "title": "Detect Cycle in a Linked List",
+    "difficulty": "Medium",
+    "category": "Trees",
+    "status": "solved"
+  },
+  {
+    "id": 42,
+    "title": "Merge Two Sorted Lists",
+    "difficulty": "Hard",
+    "category": "Array & Hashing",
+    "status": "solved"
+  },
+  {
+    "id": 43,
+    "title": "Merge K Sorted Lists",
+    "difficulty": "Easy",
+    "category": "Array & Hashing",
+    "status": "unsolved"
+  },
+  {
+    "id": 44,
+    "title": "Remove Nth Node From End Of List",
+    "difficulty": "Hard",
+    "category": "Math & Geometry",
+    "status": "solved"
+  },
+  {
+    "id": 45,
+    "title": "Reorder List",
+    "difficulty": "Medium",
+    "category": "1-D Dynamic Programming",
+    "status": "unsolved"
+  },
+  {
+    "id": 46,
+    "title": "Set Matrix Zeroes",
+    "difficulty": "Easy",
+    "category": "Bit Manipulation",
+    "status": "unsolved"
+  },
+  {
+    "id": 47,
+    "title": "Spiral Matrix",
+    "difficulty": "Easy",
+    "category": "Trees",
+    "status": "solved"
+  },
+  {
+    "id": 48,
+    "title": "Rotate Image",
+    "difficulty": "Medium",
+    "category": "Stack",
+    "status": "unsolved"
+  },
+  {
+    "id": 49,
+    "title": "Word Search",
+    "difficulty": "Medium",
+    "category": "Tries",
+    "status": "solved"
+  },
+  {
+    "id": 50,
+    "title": "Longest Substring Without Repeating Characters",
+    "difficulty": "Easy",
+    "category": "Backtracking",
+    "status": "unsolved"
+  },
+  {
+    "id": 51,
+    "title": "Longest Repeating Character Replacement",
+    "difficulty": "Hard",
+    "category": "Two Pointers",
+    "status": "solved"
+  },
+  {
+    "id": 52,
+    "title": "Minimum Window Substring",
+    "difficulty": "Medium",
+    "category": "1-D Dynamic Programming",
+    "status": "solved"
+  },
+  {
+    "id": 53,
+    "title": "Valid Anagram",
+    "difficulty": "Medium",
+    "category": "Heap / Priority Queue",
+    "status": "solved"
+  },
+  {
+    "id": 54,
+    "title": "Group Anagrams",
+    "difficulty": "Medium",
+    "category": "Stack",
+    "status": "unsolved"
+  },
+  {
+    "id": 55,
+    "title": "Valid Parentheses",
+    "difficulty": "Medium",
+    "category": "Greedy",
+    "status": "solved"
+  },
+  {
+    "id": 56,
+    "title": "Valid Palindrome",
+    "difficulty": "Medium",
+    "category": "Trees",
+    "status": "unsolved"
+  },
+  {
+    "id": 57,
+    "title": "Longest Palindromic Substring",
+    "difficulty": "Easy",
+    "category": "Sliding Window",
+    "status": "solved"
+  },
+  {
+    "id": 58,
+    "title": "Palindromic Substrings",
+    "difficulty": "Medium",
+    "category": "Stack",
+    "status": "solved"
+  },
+  {
+    "id": 59,
+    "title": "Encode and Decode Strings",
+    "difficulty": "Medium",
+    "category": "Bit Manipulation",
+    "status": "unsolved"
+  },
+  {
+    "id": 60,
+    "title": "Maximum Depth of Binary Tree",
+    "difficulty": "Medium",
+    "category": "Greedy",
+    "status": "unsolved"
+  },
+  {
+    "id": 61,
+    "title": "Same Tree",
+    "difficulty": "Medium",
+    "category": "Heap / Priority Queue",
+    "status": "unsolved"
+  },
+  {
+    "id": 62,
+    "title": "Invert/Flip Binary Tree",
+    "difficulty": "Medium",
+    "category": "Two Pointers",
+    "status": "solved"
+  },
+  {
+    "id": 63,
+    "title": "Binary Tree Maximum Path Sum",
+    "difficulty": "Easy",
+    "category": "Heap / Priority Queue",
+    "status": "solved"
+  },
+  {
+    "id": 64,
+    "title": "Binary Tree Level Order Traversal",
+    "difficulty": "Medium",
+    "category": "Binary Search",
+    "status": "unsolved"
+  },
+  {
+    "id": 65,
+    "title": "Serialize and Deserialize Binary Tree",
+    "difficulty": "Hard",
+    "category": "Math & Geometry",
+    "status": "solved"
+  },
+  {
+    "id": 66,
+    "title": "Subtree of Another Tree",
+    "difficulty": "Easy",
+    "category": "Linked List",
+    "status": "solved"
+  },
+  {
+    "id": 67,
+    "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+    "difficulty": "Medium",
+    "category": "2-D Dynamic Programming",
+    "status": "solved"
+  },
+  {
+    "id": 68,
+    "title": "Validate Binary Search Tree",
+    "difficulty": "Medium",
+    "category": "Array & Hashing",
+    "status": "solved"
+  },
+  {
+    "id": 69,
+    "title": "Kth Smallest Element in a BST",
+    "difficulty": "Medium",
+    "category": "Advanced Graphs",
+    "status": "unsolved"
+  },
+  {
+    "id": 70,
+    "title": "Lowest Common Ancestor of BST",
+    "difficulty": "Medium",
+    "category": "Intervals",
+    "status": "unsolved"
+  },
+  {
+    "id": 71,
+    "title": "Implement Trie (Prefix Tree)",
+    "difficulty": "Easy",
+    "category": "Greedy",
+    "status": "solved"
+  },
+  {
+    "id": 72,
+    "title": "Add and Search Word",
+    "difficulty": "Medium",
+    "category": "Two Pointers",
+    "status": "solved"
+  },
+  {
+    "id": 73,
+    "title": "Word Search II",
+    "difficulty": "Medium",
+    "category": "Array & Hashing",
+    "status": "unsolved"
+  },
+  {
+    "id": 74,
+    "title": "Merge K Sorted Arrays",
+    "difficulty": "Medium",
+    "category": "Trees",
+    "status": "solved"
+  },
+  {
+    "id": 75,
+    "title": "Top K Frequent Elements",
+    "difficulty": "Hard",
+    "category": "Heap / Priority Queue",
+    "status": "unsolved"
+  },
+  {
+    "id": 76,
+    "title": "Find Median from Data Stream",
+    "difficulty": "Medium",
+    "category": "1-D Dynamic Programming",
+    "status": "unsolved"
+  },
+  {
+    "id": 77,
+    "title": "Find Minimum in Rotated Sorted Array II",
+    "difficulty": "Medium",
+    "category": "Graphs",
+    "status": "unsolved"
+  },
+  {
+    "id": 78,
+    "title": "Search in Rotated Sorted Array II",
+    "difficulty": "Medium",
+    "category": "Greedy",
+    "status": "unsolved"
+  },
+  {
+    "id": 79,
+    "title": "Evaluate Reverse Polish Notation",
+    "difficulty": "Medium",
+    "category": "Trees",
+    "status": "solved"
+  },
+  {
+    "id": 80,
+    "title": "Daily Temperatures",
+    "difficulty": "Hard",
+    "category": "Binary Search",
+    "status": "solved"
+  },
+  {
+    "id": 81,
+    "title": "Car Fleet",
+    "difficulty": "Medium",
+    "category": "Sliding Window",
+    "status": "solved"
+  },
+  {
+    "id": 82,
+    "title": "Largest Rectangle in Histogram",
+    "difficulty": "Hard",
+    "category": "Sliding Window",
+    "status": "unsolved"
+  },
+  {
+    "id": 83,
+    "title": "Generate Parentheses",
+    "difficulty": "Medium",
+    "category": "Trees",
+    "status": "solved"
+  },
+  {
+    "id": 84,
+    "title": "Permutations",
+    "difficulty": "Medium",
+    "category": "Trees",
+    "status": "solved"
+  },
+  {
+    "id": 85,
+    "title": "Subsets",
+    "difficulty": "Medium",
+    "category": "Tries",
+    "status": "solved"
+  },
+  {
+    "id": 86,
+    "title": "Combination Sum II",
+    "difficulty": "Easy",
+    "category": "Array & Hashing",
+    "status": "unsolved"
+  },
+  {
+    "id": 87,
+    "title": "Word Search",
+    "difficulty": "Medium",
+    "category": "2-D Dynamic Programming",
+    "status": "unsolved"
+  },
+  {
+    "id": 88,
+    "title": "Palindrome Partitioning",
+    "difficulty": "Medium",
+    "category": "Binary Search",
+    "status": "solved"
+  },
+  {
+    "id": 89,
+    "title": "Letter Combinations of a Phone Number",
+    "difficulty": "Easy",
+    "category": "1-D Dynamic Programming",
+    "status": "solved"
+  },
+  {
+    "id": 90,
+    "title": "N-Queens",
+    "difficulty": "Hard",
+    "category": "Bit Manipulation",
+    "status": "solved"
+  },
+  {
+    "id": 91,
+    "title": "Koko Eating Bananas",
+    "difficulty": "Easy",
+    "category": "Trees",
+    "status": "solved"
+  },
+  {
+    "id": 92,
+    "title": "Find Minimum in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "category": "Stack",
+    "status": "unsolved"
+  },
+  {
+    "id": 93,
+    "title": "Time Based Key-Value Store",
+    "difficulty": "Easy",
+    "category": "Graphs",
+    "status": "solved"
+  },
+  {
+    "id": 94,
+    "title": "Median of Two Sorted Arrays",
+    "difficulty": "Medium",
+    "category": "Stack",
+    "status": "unsolved"
+  },
+  {
+    "id": 95,
+    "title": "Copy List with Random Pointer",
+    "difficulty": "Hard",
+    "category": "Bit Manipulation",
+    "status": "unsolved"
+  },
+  {
+    "id": 96,
+    "title": "Add Two Numbers",
+    "difficulty": "Medium",
+    "category": "Intervals",
+    "status": "solved"
+  },
+  {
+    "id": 97,
+    "title": "Linked List Cycle",
+    "difficulty": "Medium",
+    "category": "Greedy",
+    "status": "unsolved"
+  },
+  {
+    "id": 98,
+    "title": "Find the Duplicate Number",
+    "difficulty": "Easy",
+    "category": "Stack",
+    "status": "solved"
+  },
+  {
+    "id": 99,
+    "title": "LRU Cache",
+    "difficulty": "Medium",
+    "category": "Sliding Window",
+    "status": "unsolved"
+  },
+  {
+    "id": 100,
+    "title": "Merge K Sorted Lists",
+    "difficulty": "Hard",
+    "category": "Graphs",
+    "status": "unsolved"
+  },
+  {
+    "id": 101,
+    "title": "Reverse Nodes in k-Group",
+    "difficulty": "Easy",
+    "category": "Sliding Window",
+    "status": "solved"
+  },
+  {
+    "id": 102,
+    "title": "Diameter of Binary Tree",
+    "difficulty": "Easy",
+    "category": "Linked List",
+    "status": "solved"
+  },
+  {
+    "id": 103,
+    "title": "Balanced Binary Tree",
+    "difficulty": "Hard",
+    "category": "Trees",
+    "status": "unsolved"
+  },
+  {
+    "id": 104,
+    "title": "Count Good Nodes in Binary Tree",
+    "difficulty": "Hard",
+    "category": "Graphs",
+    "status": "unsolved"
+  },
+  {
+    "id": 105,
+    "title": "Binary Tree Right Side View",
+    "difficulty": "Medium",
+    "category": "Tries",
+    "status": "unsolved"
+  },
+  {
+    "id": 106,
+    "title": "Design Twitter",
+    "difficulty": "Medium",
+    "category": "Intervals",
+    "status": "solved"
+  },
+  {
+    "id": 107,
+    "title": "Task Scheduler",
+    "difficulty": "Medium",
+    "category": "Graphs",
+    "status": "solved"
+  },
+  {
+    "id": 108,
+    "title": "Kth Largest Element in an Array",
+    "difficulty": "Medium",
+    "category": "2-D Dynamic Programming",
+    "status": "solved"
+  },
+  {
+    "id": 109,
+    "title": "Last Stone Weight",
+    "difficulty": "Medium",
+    "category": "Sliding Window",
+    "status": "solved"
+  },
+  {
+    "id": 110,
+    "title": "K Closest Points to Origin",
+    "difficulty": "Easy",
+    "category": "Two Pointers",
+    "status": "solved"
+  },
+  {
+    "id": 111,
+    "title": "Min Cost to Connect All Points",
+    "difficulty": "Hard",
+    "category": "Bit Manipulation",
+    "status": "solved"
+  },
+  {
+    "id": 112,
+    "title": "Network Delay Time",
+    "difficulty": "Hard",
+    "category": "Trees",
+    "status": "solved"
+  },
+  {
+    "id": 113,
+    "title": "Cheapest Flights Within K Stops",
+    "difficulty": "Easy",
+    "category": "Bit Manipulation",
+    "status": "unsolved"
+  },
+  {
+    "id": 114,
+    "title": "Swim in Rising Water",
+    "difficulty": "Medium",
+    "category": "Array & Hashing",
+    "status": "solved"
+  },
+  {
+    "id": 115,
+    "title": "Alien Dictionary",
+    "difficulty": "Hard",
+    "category": "Tries",
+    "status": "unsolved"
+  },
+  {
+    "id": 116,
+    "title": "Word Ladder",
+    "difficulty": "Medium",
+    "category": "Math & Geometry",
+    "status": "solved"
+  },
+  {
+    "id": 117,
+    "title": "Reconstruct Itinerary",
+    "difficulty": "Easy",
+    "category": "1-D Dynamic Programming",
+    "status": "unsolved"
+  },
+  {
+    "id": 118,
+    "title": "Partition Equal Subset Sum",
+    "difficulty": "Medium",
+    "category": "Stack",
+    "status": "unsolved"
+  },
+  {
+    "id": 119,
+    "title": "Target Sum",
+    "difficulty": "Medium",
+    "category": "Sliding Window",
+    "status": "solved"
+  },
+  {
+    "id": 120,
+    "title": "Interleaving String",
+    "difficulty": "Medium",
+    "category": "Tries",
+    "status": "solved"
+  },
+  {
+    "id": 121,
+    "title": "Edit Distance",
+    "difficulty": "Easy",
+    "category": "Intervals",
+    "status": "unsolved"
+  },
+  {
+    "id": 122,
+    "title": "Burst Balloons",
+    "difficulty": "Medium",
+    "category": "Bit Manipulation",
+    "status": "solved"
+  },
+  {
+    "id": 123,
+    "title": "Regular Expression Matching",
+    "difficulty": "Hard",
+    "category": "Two Pointers",
+    "status": "solved"
+  },
+  {
+    "id": 124,
+    "title": "Gas Station",
+    "difficulty": "Hard",
+    "category": "Trees",
+    "status": "solved"
+  },
+  {
+    "id": 125,
+    "title": "Hand of Straights",
+    "difficulty": "Medium",
+    "category": "Sliding Window",
+    "status": "solved"
+  },
+  {
+    "id": 126,
+    "title": "Merge Triplets to Form Target Triplet",
+    "difficulty": "Medium",
+    "category": "Sliding Window",
+    "status": "solved"
+  },
+  {
+    "id": 127,
+    "title": "Partition Labels",
+    "difficulty": "Medium",
+    "category": "2-D Dynamic Programming",
+    "status": "unsolved"
+  },
+  {
+    "id": 128,
+    "title": "Valid Parenthesis String",
+    "difficulty": "Medium",
+    "category": "Trees",
+    "status": "solved"
+  },
+  {
+    "id": 129,
+    "title": "Multiply Strings",
+    "difficulty": "Medium",
+    "category": "Heap / Priority Queue",
+    "status": "unsolved"
+  },
+  {
+    "id": 130,
+    "title": "Pow(x, n)",
+    "difficulty": "Medium",
+    "category": "Intervals",
+    "status": "solved"
+  },
+  {
+    "id": 131,
+    "title": "Detect Squares",
+    "difficulty": "Hard",
+    "category": "Intervals",
+    "status": "solved"
+  },
+  {
+    "id": 132,
+    "title": "Happy Number",
+    "difficulty": "Medium",
+    "category": "Two Pointers",
+    "status": "solved"
+  },
+  {
+    "id": 133,
+    "title": "Plus One",
+    "difficulty": "Medium",
+    "category": "Sliding Window",
+    "status": "unsolved"
+  },
+  {
+    "id": 134,
+    "title": "Single Number",
+    "difficulty": "Easy",
+    "category": "Bit Manipulation",
+    "status": "solved"
+  },
+  {
+    "id": 135,
+    "title": "Reverse Integer",
+    "difficulty": "Easy",
+    "category": "Greedy",
+    "status": "solved"
+  },
+  {
+    "id": 136,
+    "title": "Algorithm Challenge 135",
+    "difficulty": "Medium",
+    "category": "Tries",
+    "status": "solved"
+  },
+  {
+    "id": 137,
+    "title": "Algorithm Challenge 136",
+    "difficulty": "Medium",
+    "category": "Binary Search",
+    "status": "solved"
+  },
+  {
+    "id": 138,
+    "title": "Algorithm Challenge 137",
+    "difficulty": "Easy",
+    "category": "Backtracking",
+    "status": "solved"
+  },
+  {
+    "id": 139,
+    "title": "Algorithm Challenge 138",
+    "difficulty": "Hard",
+    "category": "Heap / Priority Queue",
+    "status": "unsolved"
+  },
+  {
+    "id": 140,
+    "title": "Algorithm Challenge 139",
+    "difficulty": "Medium",
+    "category": "Bit Manipulation",
+    "status": "solved"
+  },
+  {
+    "id": 141,
+    "title": "Algorithm Challenge 140",
+    "difficulty": "Medium",
+    "category": "Linked List",
+    "status": "unsolved"
+  },
+  {
+    "id": 142,
+    "title": "Algorithm Challenge 141",
+    "difficulty": "Medium",
+    "category": "2-D Dynamic Programming",
+    "status": "unsolved"
+  },
+  {
+    "id": 143,
+    "title": "Algorithm Challenge 142",
+    "difficulty": "Easy",
+    "category": "Linked List",
+    "status": "solved"
+  },
+  {
+    "id": 144,
+    "title": "Algorithm Challenge 143",
+    "difficulty": "Medium",
+    "category": "Trees",
+    "status": "unsolved"
+  },
+  {
+    "id": 145,
+    "title": "Algorithm Challenge 144",
+    "difficulty": "Medium",
+    "category": "Stack",
+    "status": "solved"
+  },
+  {
+    "id": 146,
+    "title": "Algorithm Challenge 145",
+    "difficulty": "Hard",
+    "category": "Binary Search",
+    "status": "solved"
+  },
+  {
+    "id": 147,
+    "title": "Algorithm Challenge 146",
+    "difficulty": "Medium",
+    "category": "Greedy",
+    "status": "solved"
+  },
+  {
+    "id": 148,
+    "title": "Algorithm Challenge 147",
+    "difficulty": "Medium",
+    "category": "Sliding Window",
+    "status": "unsolved"
+  },
+  {
+    "id": 149,
+    "title": "Algorithm Challenge 148",
+    "difficulty": "Medium",
+    "category": "1-D Dynamic Programming",
+    "status": "solved"
+  },
+  {
+    "id": 150,
+    "title": "Algorithm Challenge 149",
+    "difficulty": "Medium",
+    "category": "Stack",
+    "status": "solved"
+  },
+  {
+    "id": 151,
+    "title": "Algorithm Challenge 150",
+    "difficulty": "Easy",
+    "category": "Array & Hashing",
+    "status": "solved"
+  },
+  {
+    "id": 152,
+    "title": "Algorithm Challenge 151",
+    "difficulty": "Medium",
+    "category": "Backtracking",
+    "status": "solved"
+  },
+  {
+    "id": 153,
+    "title": "Algorithm Challenge 152",
+    "difficulty": "Medium",
+    "category": "Array & Hashing",
+    "status": "solved"
+  },
+  {
+    "id": 154,
+    "title": "Algorithm Challenge 153",
+    "difficulty": "Easy",
+    "category": "Tries",
+    "status": "solved"
+  },
+  {
+    "id": 155,
+    "title": "Algorithm Challenge 154",
+    "difficulty": "Medium",
+    "category": "Math & Geometry",
+    "status": "solved"
+  },
+  {
+    "id": 156,
+    "title": "Algorithm Challenge 155",
+    "difficulty": "Medium",
+    "category": "Advanced Graphs",
+    "status": "unsolved"
+  },
+  {
+    "id": 157,
+    "title": "Algorithm Challenge 156",
+    "difficulty": "Medium",
+    "category": "Heap / Priority Queue",
+    "status": "solved"
+  },
+  {
+    "id": 158,
+    "title": "Algorithm Challenge 157",
+    "difficulty": "Medium",
+    "category": "Sliding Window",
+    "status": "solved"
+  },
+  {
+    "id": 159,
+    "title": "Algorithm Challenge 158",
+    "difficulty": "Medium",
+    "category": "Stack",
+    "status": "solved"
+  },
+  {
+    "id": 160,
+    "title": "Algorithm Challenge 159",
+    "difficulty": "Medium",
+    "category": "Bit Manipulation",
+    "status": "solved"
+  },
+  {
+    "id": 161,
+    "title": "Algorithm Challenge 160",
+    "difficulty": "Medium",
+    "category": "Two Pointers",
+    "status": "solved"
+  },
+  {
+    "id": 162,
+    "title": "Algorithm Challenge 161",
+    "difficulty": "Medium",
+    "category": "Linked List",
+    "status": "unsolved"
+  },
+  {
+    "id": 163,
+    "title": "Algorithm Challenge 162",
+    "difficulty": "Medium",
+    "category": "Bit Manipulation",
+    "status": "solved"
+  },
+  {
+    "id": 164,
+    "title": "Algorithm Challenge 163",
+    "difficulty": "Medium",
+    "category": "Binary Search",
+    "status": "unsolved"
+  },
+  {
+    "id": 165,
+    "title": "Algorithm Challenge 164",
+    "difficulty": "Medium",
+    "category": "Linked List",
+    "status": "solved"
+  },
+  {
+    "id": 166,
+    "title": "Algorithm Challenge 165",
+    "difficulty": "Easy",
+    "category": "Trees",
+    "status": "unsolved"
+  },
+  {
+    "id": 167,
+    "title": "Algorithm Challenge 166",
+    "difficulty": "Easy",
+    "category": "Bit Manipulation",
+    "status": "solved"
+  },
+  {
+    "id": 168,
+    "title": "Algorithm Challenge 167",
+    "difficulty": "Easy",
+    "category": "Trees",
+    "status": "solved"
+  },
+  {
+    "id": 169,
+    "title": "Algorithm Challenge 168",
+    "difficulty": "Medium",
+    "category": "2-D Dynamic Programming",
+    "status": "unsolved"
+  },
+  {
+    "id": 170,
+    "title": "Algorithm Challenge 169",
+    "difficulty": "Medium",
+    "category": "Bit Manipulation",
+    "status": "unsolved"
+  },
+  {
+    "id": 171,
+    "title": "Algorithm Challenge 170",
+    "difficulty": "Medium",
+    "category": "Math & Geometry",
+    "status": "solved"
+  },
+  {
+    "id": 172,
+    "title": "Algorithm Challenge 171",
+    "difficulty": "Easy",
+    "category": "1-D Dynamic Programming",
+    "status": "solved"
+  },
+  {
+    "id": 173,
+    "title": "Algorithm Challenge 172",
+    "difficulty": "Medium",
+    "category": "Graphs",
+    "status": "unsolved"
+  },
+  {
+    "id": 174,
+    "title": "Algorithm Challenge 173",
+    "difficulty": "Medium",
+    "category": "Tries",
+    "status": "solved"
+  },
+  {
+    "id": 175,
+    "title": "Algorithm Challenge 174",
+    "difficulty": "Easy",
+    "category": "Linked List",
+    "status": "solved"
+  },
+  {
+    "id": 176,
+    "title": "Algorithm Challenge 175",
+    "difficulty": "Easy",
+    "category": "Advanced Graphs",
+    "status": "unsolved"
+  },
+  {
+    "id": 177,
+    "title": "Algorithm Challenge 176",
+    "difficulty": "Hard",
+    "category": "1-D Dynamic Programming",
+    "status": "unsolved"
+  },
+  {
+    "id": 178,
+    "title": "Algorithm Challenge 177",
+    "difficulty": "Medium",
+    "category": "Tries",
+    "status": "solved"
+  },
+  {
+    "id": 179,
+    "title": "Algorithm Challenge 178",
+    "difficulty": "Medium",
+    "category": "Trees",
+    "status": "unsolved"
+  },
+  {
+    "id": 180,
+    "title": "Algorithm Challenge 179",
+    "difficulty": "Hard",
+    "category": "Backtracking",
+    "status": "solved"
+  },
+  {
+    "id": 181,
+    "title": "Algorithm Challenge 180",
+    "difficulty": "Medium",
+    "category": "Backtracking",
+    "status": "solved"
+  },
+  {
+    "id": 182,
+    "title": "Algorithm Challenge 181",
+    "difficulty": "Medium",
+    "category": "1-D Dynamic Programming",
+    "status": "solved"
+  },
+  {
+    "id": 183,
+    "title": "Algorithm Challenge 182",
+    "difficulty": "Medium",
+    "category": "Math & Geometry",
+    "status": "unsolved"
+  },
+  {
+    "id": 184,
+    "title": "Algorithm Challenge 183",
+    "difficulty": "Medium",
+    "category": "Backtracking",
+    "status": "unsolved"
+  },
+  {
+    "id": 185,
+    "title": "Algorithm Challenge 184",
+    "difficulty": "Medium",
+    "category": "Two Pointers",
+    "status": "solved"
+  },
+  {
+    "id": 186,
+    "title": "Algorithm Challenge 185",
+    "difficulty": "Medium",
+    "category": "Advanced Graphs",
+    "status": "unsolved"
+  },
+  {
+    "id": 187,
+    "title": "Algorithm Challenge 186",
+    "difficulty": "Medium",
+    "category": "Math & Geometry",
+    "status": "unsolved"
+  },
+  {
+    "id": 188,
+    "title": "Algorithm Challenge 187",
+    "difficulty": "Easy",
+    "category": "Intervals",
+    "status": "solved"
+  },
+  {
+    "id": 189,
+    "title": "Algorithm Challenge 188",
+    "difficulty": "Hard",
+    "category": "Backtracking",
+    "status": "solved"
+  },
+  {
+    "id": 190,
+    "title": "Algorithm Challenge 189",
+    "difficulty": "Easy",
+    "category": "Stack",
+    "status": "solved"
+  },
+  {
+    "id": 191,
+    "title": "Algorithm Challenge 190",
+    "difficulty": "Medium",
+    "category": "Bit Manipulation",
+    "status": "solved"
+  },
+  {
+    "id": 192,
+    "title": "Algorithm Challenge 191",
+    "difficulty": "Hard",
+    "category": "Linked List",
+    "status": "unsolved"
+  },
+  {
+    "id": 193,
+    "title": "Algorithm Challenge 192",
+    "difficulty": "Medium",
+    "category": "2-D Dynamic Programming",
+    "status": "unsolved"
+  },
+  {
+    "id": 194,
+    "title": "Algorithm Challenge 193",
+    "difficulty": "Medium",
+    "category": "Array & Hashing",
+    "status": "solved"
+  },
+  {
+    "id": 195,
+    "title": "Algorithm Challenge 194",
+    "difficulty": "Easy",
+    "category": "Trees",
+    "status": "unsolved"
+  },
+  {
+    "id": 196,
+    "title": "Algorithm Challenge 195",
+    "difficulty": "Hard",
+    "category": "Greedy",
+    "status": "solved"
+  },
+  {
+    "id": 197,
+    "title": "Algorithm Challenge 196",
+    "difficulty": "Medium",
+    "category": "Heap / Priority Queue",
+    "status": "unsolved"
+  },
+  {
+    "id": 198,
+    "title": "Algorithm Challenge 197",
+    "difficulty": "Hard",
+    "category": "Two Pointers",
+    "status": "unsolved"
+  },
+  {
+    "id": 199,
+    "title": "Algorithm Challenge 198",
+    "difficulty": "Medium",
+    "category": "Graphs",
+    "status": "solved"
+  },
+  {
+    "id": 200,
+    "title": "Algorithm Challenge 199",
+    "difficulty": "Easy",
+    "category": "Stack",
+    "status": "solved"
+  },
+  {
+    "id": 201,
+    "title": "Algorithm Challenge 200",
+    "difficulty": "Medium",
+    "category": "Math & Geometry",
+    "status": "unsolved"
+  },
+  {
+    "id": 202,
+    "title": "Algorithm Challenge 201",
+    "difficulty": "Medium",
+    "category": "Backtracking",
+    "status": "unsolved"
+  },
+  {
+    "id": 203,
+    "title": "Algorithm Challenge 202",
+    "difficulty": "Easy",
+    "category": "Linked List",
+    "status": "solved"
+  },
+  {
+    "id": 204,
+    "title": "Algorithm Challenge 203",
+    "difficulty": "Easy",
+    "category": "Tries",
+    "status": "unsolved"
+  },
+  {
+    "id": 205,
+    "title": "Algorithm Challenge 204",
+    "difficulty": "Easy",
+    "category": "Intervals",
+    "status": "unsolved"
+  },
+  {
+    "id": 206,
+    "title": "Algorithm Challenge 205",
+    "difficulty": "Medium",
+    "category": "Two Pointers",
+    "status": "unsolved"
+  },
+  {
+    "id": 207,
+    "title": "Algorithm Challenge 206",
+    "difficulty": "Hard",
+    "category": "Trees",
+    "status": "unsolved"
+  },
+  {
+    "id": 208,
+    "title": "Algorithm Challenge 207",
+    "difficulty": "Hard",
+    "category": "Bit Manipulation",
+    "status": "solved"
+  },
+  {
+    "id": 209,
+    "title": "Algorithm Challenge 208",
+    "difficulty": "Medium",
+    "category": "Sliding Window",
+    "status": "solved"
+  },
+  {
+    "id": 210,
+    "title": "Algorithm Challenge 209",
+    "difficulty": "Medium",
+    "category": "Binary Search",
+    "status": "unsolved"
+  },
+  {
+    "id": 211,
+    "title": "Algorithm Challenge 210",
+    "difficulty": "Medium",
+    "category": "Intervals",
+    "status": "solved"
+  },
+  {
+    "id": 212,
+    "title": "Algorithm Challenge 211",
+    "difficulty": "Hard",
+    "category": "Math & Geometry",
+    "status": "solved"
+  },
+  {
+    "id": 213,
+    "title": "Algorithm Challenge 212",
+    "difficulty": "Medium",
+    "category": "Tries",
+    "status": "solved"
+  },
+  {
+    "id": 214,
+    "title": "Algorithm Challenge 213",
+    "difficulty": "Medium",
+    "category": "Graphs",
+    "status": "solved"
+  },
+  {
+    "id": 215,
+    "title": "Algorithm Challenge 214",
+    "difficulty": "Medium",
+    "category": "Sliding Window",
+    "status": "unsolved"
+  },
+  {
+    "id": 216,
+    "title": "Algorithm Challenge 215",
+    "difficulty": "Hard",
+    "category": "Tries",
+    "status": "unsolved"
+  },
+  {
+    "id": 217,
+    "title": "Algorithm Challenge 216",
+    "difficulty": "Hard",
+    "category": "Graphs",
+    "status": "unsolved"
+  },
+  {
+    "id": 218,
+    "title": "Algorithm Challenge 217",
+    "difficulty": "Medium",
+    "category": "Sliding Window",
+    "status": "solved"
+  },
+  {
+    "id": 219,
+    "title": "Algorithm Challenge 218",
+    "difficulty": "Easy",
+    "category": "Sliding Window",
+    "status": "unsolved"
+  },
+  {
+    "id": 220,
+    "title": "Algorithm Challenge 219",
+    "difficulty": "Medium",
+    "category": "Two Pointers",
+    "status": "solved"
+  },
+  {
+    "id": 221,
+    "title": "Algorithm Challenge 220",
+    "difficulty": "Medium",
+    "category": "Greedy",
+    "status": "unsolved"
+  },
+  {
+    "id": 222,
+    "title": "Algorithm Challenge 221",
+    "difficulty": "Medium",
+    "category": "Graphs",
+    "status": "unsolved"
+  },
+  {
+    "id": 223,
+    "title": "Algorithm Challenge 222",
+    "difficulty": "Medium",
+    "category": "Intervals",
+    "status": "solved"
+  },
+  {
+    "id": 224,
+    "title": "Algorithm Challenge 223",
+    "difficulty": "Medium",
+    "category": "Backtracking",
+    "status": "unsolved"
+  },
+  {
+    "id": 225,
+    "title": "Algorithm Challenge 224",
+    "difficulty": "Medium",
+    "category": "Advanced Graphs",
+    "status": "unsolved"
+  },
+  {
+    "id": 226,
+    "title": "Algorithm Challenge 225",
+    "difficulty": "Easy",
+    "category": "Backtracking",
+    "status": "solved"
+  },
+  {
+    "id": 227,
+    "title": "Algorithm Challenge 226",
+    "difficulty": "Easy",
+    "category": "Bit Manipulation",
+    "status": "solved"
+  },
+  {
+    "id": 228,
+    "title": "Algorithm Challenge 227",
+    "difficulty": "Hard",
+    "category": "Array & Hashing",
+    "status": "unsolved"
+  },
+  {
+    "id": 229,
+    "title": "Algorithm Challenge 228",
+    "difficulty": "Hard",
+    "category": "Tries",
+    "status": "solved"
+  },
+  {
+    "id": 230,
+    "title": "Algorithm Challenge 229",
+    "difficulty": "Hard",
+    "category": "Binary Search",
+    "status": "unsolved"
+  },
+  {
+    "id": 231,
+    "title": "Algorithm Challenge 230",
+    "difficulty": "Medium",
+    "category": "Stack",
+    "status": "unsolved"
+  },
+  {
+    "id": 232,
+    "title": "Algorithm Challenge 231",
+    "difficulty": "Hard",
+    "category": "Linked List",
+    "status": "solved"
+  },
+  {
+    "id": 233,
+    "title": "Algorithm Challenge 232",
+    "difficulty": "Medium",
+    "category": "1-D Dynamic Programming",
+    "status": "unsolved"
+  },
+  {
+    "id": 234,
+    "title": "Algorithm Challenge 233",
+    "difficulty": "Easy",
+    "category": "Linked List",
+    "status": "solved"
+  },
+  {
+    "id": 235,
+    "title": "Algorithm Challenge 234",
+    "difficulty": "Easy",
+    "category": "Heap / Priority Queue",
+    "status": "solved"
+  },
+  {
+    "id": 236,
+    "title": "Algorithm Challenge 235",
+    "difficulty": "Medium",
+    "category": "Trees",
+    "status": "unsolved"
+  },
+  {
+    "id": 237,
+    "title": "Algorithm Challenge 236",
+    "difficulty": "Hard",
+    "category": "Sliding Window",
+    "status": "unsolved"
+  },
+  {
+    "id": 238,
+    "title": "Algorithm Challenge 237",
+    "difficulty": "Medium",
+    "category": "Intervals",
+    "status": "unsolved"
+  },
+  {
+    "id": 239,
+    "title": "Algorithm Challenge 238",
+    "difficulty": "Medium",
+    "category": "Binary Search",
+    "status": "unsolved"
+  },
+  {
+    "id": 240,
+    "title": "Algorithm Challenge 239",
+    "difficulty": "Medium",
+    "category": "Greedy",
+    "status": "solved"
+  },
+  {
+    "id": 241,
+    "title": "Algorithm Challenge 240",
+    "difficulty": "Easy",
+    "category": "Advanced Graphs",
+    "status": "solved"
+  },
+  {
+    "id": 242,
+    "title": "Algorithm Challenge 241",
+    "difficulty": "Medium",
+    "category": "Graphs",
+    "status": "solved"
+  },
+  {
+    "id": 243,
+    "title": "Algorithm Challenge 242",
+    "difficulty": "Easy",
+    "category": "Advanced Graphs",
+    "status": "unsolved"
+  },
+  {
+    "id": 244,
+    "title": "Algorithm Challenge 243",
+    "difficulty": "Medium",
+    "category": "Heap / Priority Queue",
+    "status": "unsolved"
+  },
+  {
+    "id": 245,
+    "title": "Algorithm Challenge 244",
+    "difficulty": "Medium",
+    "category": "Bit Manipulation",
+    "status": "unsolved"
+  },
+  {
+    "id": 246,
+    "title": "Algorithm Challenge 245",
+    "difficulty": "Easy",
+    "category": "Linked List",
+    "status": "solved"
+  },
+  {
+    "id": 247,
+    "title": "Algorithm Challenge 246",
+    "difficulty": "Medium",
+    "category": "Two Pointers",
+    "status": "solved"
+  },
+  {
+    "id": 248,
+    "title": "Algorithm Challenge 247",
+    "difficulty": "Easy",
+    "category": "Binary Search",
+    "status": "solved"
+  },
+  {
+    "id": 249,
+    "title": "Algorithm Challenge 248",
+    "difficulty": "Easy",
+    "category": "Array & Hashing",
+    "status": "solved"
+  },
+  {
+    "id": 250,
+    "title": "Algorithm Challenge 249",
+    "difficulty": "Easy",
+    "category": "Bit Manipulation",
+    "status": "solved"
+  }
+]
