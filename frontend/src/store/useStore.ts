@@ -1,111 +1,215 @@
 import { create } from 'zustand';
-import type { User } from '../types';
-import { fetchUser } from '../services/mockApi';
+import type { User, SyncReport, Placify250Progress, Badge } from '../types';
+import {
+  API_BASE,
+  getAuthToken,
+  apiFetchMe,
+  apiLoginDemo,
+  apiLoginEmail,
+  apiRegisterEmail,
+  apiUpdateProfile,
+  apiSyncProfiles,
+  apiCompleteArenaBoss,
+  apiSavePlacify250
+} from '../services/api';
 
 interface AppState {
   user: User | null;
   isLoading: boolean;
+  isSyncing: boolean;
   isNewUser: boolean;
+  authModalOpen: boolean;
+  lastSyncReport: SyncReport | null;
+  theme: 'dark' | 'light';
+  setAuthModalOpen: (open: boolean) => void;
+  setUser: (user: User | null) => void;
   loadUser: () => Promise<void>;
-  loginWithGoogle: (credential: string) => Promise<void>;
+  loginWithGoogle: (credential: string, role?: 'student' | 'recruiter') => Promise<void>;
+  loginWithEmail: (email: string, password: string) => Promise<void>;
+  registerWithEmail: (payload: {
+    name: string;
+    email: string;
+    password: string;
+    role: 'student' | 'recruiter';
+    college?: string;
+    companyName?: string;
+  }) => Promise<boolean>;
+  loginDemo: (role: 'student' | 'recruiter') => Promise<User | null>;
   logout: () => void;
-  updateProfile: (userData: Partial<User>) => Promise<void>;
-  completeOnboarding: (userData: Partial<User>) => Promise<void>;
-  theme: "dark" | "light"; // strictly dark mode mostly
+  updateProfile: (userData: Partial<User>) => Promise<User | null>;
+  syncExternalProfiles: (links?: User['links']) => Promise<{ user: User; syncReport: SyncReport } | null>;
+  completeOnboarding: (userData: Partial<User>, syncNow?: boolean) => Promise<void>;
+  completeArenaBoss: (bossId: string, badge?: Badge) => Promise<void>;
+  savePlacify250: (progress: Placify250Progress) => Promise<void>;
 }
 
-const calculateDynamicScore = async (user: User | Partial<User>): Promise<number> => {
-  let score = 1000;
-  if (user.links) {
-    if (user.links.linkedin) score += 2000;
-    if (user.links.github) {
-      score += 5000;
-      try {
-        const username = user.links.github.split('/').filter(Boolean).pop();
-        if (username) {
-          const res = await fetch(`https://api.github.com/users/${username}`);
-          if (res.ok) {
-            const data = await res.json();
-            if (data.public_repos) score += data.public_repos * 100;
-            if (data.followers) score += data.followers * 500;
-          }
-        }
-      } catch (e) {
-        console.error("Failed to fetch Github stats:", e);
-      }
-    }
-    if (user.links.leetcode) {
-      score += 8000;
-      try {
-        const username = user.links.leetcode.split('/').filter(Boolean).pop();
-        if (username) {
-          const mockSolved = (username.length * 42) % 500 + 50; 
-          score += mockSolved * 10;
-        }
-      } catch (e) {
-        console.error("Failed to mock Leetcode stats:", e);
-      }
-    }
-  }
-  return score;
-};
-
-export const useStore = create<AppState>((set) => ({
+export const useStore = create<AppState>((set, get) => ({
   user: null,
   isLoading: false,
+  isSyncing: false,
   isNewUser: false,
-  theme: "dark",
+  authModalOpen: false,
+  lastSyncReport: null,
+  theme: 'dark',
+
+  setAuthModalOpen: (open) => set({ authModalOpen: open }),
+  setUser: (user) => set({ user }),
+
   loadUser: async () => {
+    const params = new URLSearchParams(window.location.search);
+    const authToken = params.get('authToken');
+    if (authToken) {
+      localStorage.setItem('placify_token', authToken);
+      params.delete('authToken');
+      const remaining = params.toString();
+      const nextUrl = `${window.location.pathname}${remaining ? `?${remaining}` : ''}${window.location.hash}`;
+      window.history.replaceState({}, '', nextUrl);
+    }
+
+    const token = getAuthToken();
+    if (!token) {
+      set({ user: null, isLoading: false });
+      return;
+    }
     set({ isLoading: true });
     try {
-      const user = await fetchUser();
+      const { user } = await apiFetchMe();
       set({ user, isLoading: false, isNewUser: false });
-    } catch (e) {
-      set({ isLoading: false });
+    } catch {
+      localStorage.removeItem('placify_token');
+      set({ user: null, isLoading: false });
     }
   },
-  loginWithGoogle: async (credential: string) => {
+
+  loginWithGoogle: async (credential: string, role: 'student' | 'recruiter' = 'student') => {
     set({ isLoading: true });
     try {
-      const res = await fetch('http://localhost:5000/api/auth/google', {
+      const res = await fetch(`${API_BASE}/auth/google`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ token: credential })
+        body: JSON.stringify({ token: credential, role })
       });
       if (res.ok) {
         const data = await res.json();
         localStorage.setItem('placify_token', data.token);
-        set({ user: data.user, isNewUser: data.isNewUser, isLoading: false });
+        set({ user: data.user, isNewUser: data.isNewUser, isLoading: false, authModalOpen: false });
       } else {
-        // Fallback for prototyping if backend is not running or missing Client ID
-        const mockUser = await fetchUser();
-        set({ user: mockUser, isNewUser: true, isLoading: false });
+        set({ isLoading: false });
       }
-    } catch (e) {
-      const mockUser = await fetchUser();
-      set({ user: mockUser, isNewUser: true, isLoading: false });
+    } catch {
+      set({ isLoading: false });
     }
   },
-  completeOnboarding: async (userData) => {
-    const state = useStore.getState();
-    const updatedUser = state.user ? { ...state.user, ...userData } : (userData as User);
-    const newScore = await calculateDynamicScore(updatedUser);
-    updatedUser.publicSkillScore = newScore;
-    set({
-      user: updatedUser,
-      isNewUser: false
-    });
+
+  loginWithEmail: async (email: string, password: string) => {
+    set({ isLoading: true });
+    try {
+      const data = await apiLoginEmail(email, password);
+      localStorage.setItem('placify_token', data.token);
+      set({ user: data.user, isNewUser: data.isNewUser, isLoading: false, authModalOpen: false });
+    } catch (err) {
+      set({ isLoading: false });
+      throw err;
+    }
   },
+
+  registerWithEmail: async (payload) => {
+    set({ isLoading: true });
+    try {
+      const data = await apiRegisterEmail(payload);
+      localStorage.setItem('placify_token', data.token);
+      set({ user: data.user, isNewUser: data.isNewUser, isLoading: false, authModalOpen: false });
+      return data.isNewUser;
+    } catch (err) {
+      set({ isLoading: false });
+      throw err;
+    }
+  },
+
+  loginDemo: async (role: 'student' | 'recruiter') => {
+    set({ isLoading: true });
+    try {
+      const data = await apiLoginDemo(role);
+      localStorage.setItem('placify_token', data.token);
+      set({ user: data.user, isNewUser: false, isLoading: false, authModalOpen: false });
+      return data.user;
+    } catch {
+      set({ isLoading: false });
+      return null;
+    }
+  },
+
   logout: () => {
     localStorage.removeItem('placify_token');
-    set({ user: null });
+    set({ user: null, isNewUser: false, lastSyncReport: null });
   },
+
   updateProfile: async (userData) => {
-    const state = useStore.getState();
-    if (!state.user) return;
-    const updatedUser = { ...state.user, ...userData };
-    const newScore = await calculateDynamicScore(updatedUser);
-    updatedUser.publicSkillScore = newScore;
-    set({ user: updatedUser });
+    const current = get().user;
+    if (!current) return null;
+    try {
+      const updated = await apiUpdateProfile(userData);
+      set({ user: updated });
+      return updated;
+    } catch (err) {
+      console.error('Update profile error:', err);
+      const fallback = { ...current, ...userData };
+      set({ user: fallback });
+      return fallback;
+    }
+  },
+
+  syncExternalProfiles: async (links) => {
+    if (!get().user) return null;
+    set({ isSyncing: true });
+    try {
+      const result = await apiSyncProfiles(links);
+      set({ user: result.user, lastSyncReport: result.syncReport, isSyncing: false });
+      return result;
+    } catch (err) {
+      console.error('Sync profiles error:', err);
+      set({ isSyncing: false });
+      return null;
+    }
+  },
+
+  completeOnboarding: async (userData, syncNow = true) => {
+    set({ isLoading: true });
+    try {
+      const updated = await apiUpdateProfile(userData);
+      set({ user: updated, isNewUser: false });
+      if (syncNow && (userData.links?.github || userData.links?.leetcode || userData.links?.codeforces)) {
+        set({ isSyncing: true });
+        try {
+          const syncRes = await apiSyncProfiles(userData.links);
+          set({ user: syncRes.user, lastSyncReport: syncRes.syncReport });
+        } finally {
+          set({ isSyncing: false });
+        }
+      }
+    } finally {
+      set({ isLoading: false });
+    }
+  },
+
+  completeArenaBoss: async (bossId, badge) => {
+    if (!get().user) return;
+    try {
+      const updated = await apiCompleteArenaBoss(bossId, badge);
+      set({ user: updated });
+    } catch (err) {
+      console.error('Failed to record arena completion:', err);
+    }
+  },
+
+  savePlacify250: async (progress) => {
+    localStorage.setItem('placify250_progress', JSON.stringify(progress));
+    if (!get().user) return;
+    try {
+      const updated = await apiSavePlacify250(progress);
+      set({ user: updated });
+    } catch (err) {
+      console.error('Failed to sync Placify 250 progress:', err);
+    }
   }
 }));

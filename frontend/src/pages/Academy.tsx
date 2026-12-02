@@ -7,7 +7,7 @@ import type { SkillNode, ArenaBossFight } from '../types';
 import { useNavigate } from 'react-router-dom';
 import { Placify250 } from './Placify250';
 
-const IconMap: Record<string, React.ElementType> = {
+const IconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   Terminal, Database, Server, Cpu, Shield
 };
 

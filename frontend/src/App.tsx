@@ -10,9 +10,12 @@ const Dashboard = React.lazy(() => import('./pages/Dashboard'));
 const Academy = React.lazy(() => import('./pages/Academy'));
 const Arena = React.lazy(() => import('./pages/Arena'));
 const Guildhall = React.lazy(() => import('./pages/Guildhall'));
+const Hub = React.lazy(() => import('./pages/Hub'));
 const Rankings = React.lazy(() => import('./pages/Rankings'));
 const Jobs = React.lazy(() => import('./pages/Jobs'));
+const Recruiter = React.lazy(() => import('./pages/Recruiter'));
 const Profile = React.lazy(() => import('./pages/Profile'));
+const PublicProfile = React.lazy(() => import('./pages/PublicProfile'));
 const Onboarding = React.lazy(() => import('./pages/Onboarding'));
 const ATS = React.lazy(() => import('./pages/ATS'));
 
@@ -32,10 +35,13 @@ const AnimatedRoutes = () => {
         <Route path="/academy" element={<PageWrapper><Academy /></PageWrapper>} />
         <Route path="/arena" element={<PageWrapper><Arena /></PageWrapper>} />
         <Route path="/guildhall" element={<PageWrapper><Guildhall /></PageWrapper>} />
+        <Route path="/hub" element={<PageWrapper><Hub /></PageWrapper>} />
         <Route path="/rankings" element={<PageWrapper><Rankings /></PageWrapper>} />
         <Route path="/jobs" element={<PageWrapper><Jobs /></PageWrapper>} />
+        <Route path="/recruiter" element={<PageWrapper><Recruiter /></PageWrapper>} />
         <Route path="/ats" element={<PageWrapper><ATS /></PageWrapper>} />
         <Route path="/profile" element={<PageWrapper><Profile /></PageWrapper>} />
+        <Route path="/u/:username" element={<PageWrapper><PublicProfile /></PageWrapper>} />
         <Route path="/onboarding" element={<PageWrapper><Onboarding /></PageWrapper>} />
       </Routes>
     </AnimatePresence>
@@ -43,7 +49,7 @@ const AnimatedRoutes = () => {
 };
 
 function App() {
-  const loadUser = useStore(state => state.loadUser);
+  const loadUser = useStore((state) => state.loadUser);
 
   useEffect(() => {
     loadUser();

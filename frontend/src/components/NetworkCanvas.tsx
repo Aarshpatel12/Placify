@@ -1,11 +1,11 @@
-import React, { useRef, useMemo } from 'react';
+import { useRef, useMemo } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { Points, PointMaterial } from '@react-three/drei';
 import { EffectComposer, Bloom } from '@react-three/postprocessing';
 import * as THREE from 'three';
 
 const ParticleSwarm = (props: any) => {
-  const ref = useRef<any>();
+  const ref = useRef<THREE.Points | null>(null);
   
   const sphere = useMemo(() => {
     const points = new Float32Array(5000 * 3);
